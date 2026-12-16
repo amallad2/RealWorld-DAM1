@@ -97,13 +97,9 @@ Enumerem tots els requisits funcionals RF
 |RF1.8 | Modificar perfil d'usuari | Registrat |Desitjable |
 
 
-
-
-
-
-
-
 ## 5. Contrast amb l'especificació oficial
+
+**Ho farem a classe junt amb el professor**
 
 
 
