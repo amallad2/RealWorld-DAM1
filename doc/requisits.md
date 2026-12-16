@@ -58,12 +58,12 @@ Per a cada història escriu un criteri del camí correcte i un d'error (què pas
 - Cami correcte: puc veure el nº de likes d'un article només des de la plana principal
 - Camí error: si clico al like em redirigeix a la plana d'iniciar sessió
 
-**Història d'Usuari**: Com a usuari registrat vull crear articles per a que tots tots els rols d'usuari puguin llegir-los\
+**Història d'Usuari**: Com a usuari registrat vull crear articles per a que tots tots els rols d'usuari puguin llegir-los
 - Cami correcte: puc crear articles des del formulari escrivint: Title, About i Content
 - Camí error: Si no omplo un d'aquests camps (Title, About o Content) em dona un alert indicant que falta un camp concret
 
 
-## 4. Prioritats
+## 4. Requisits Funcionals ( Numera i prioritza )
 
 
 ## 5. Contrast amb l'especificació oficial
