@@ -80,7 +80,9 @@ Modificar articles o perfil d'usuari podria estar entre Obligatori i desitjable,
 - Obligatori: Els autors han de poder modificar articles per solucionar possibles errades.
 - Desitjable: L'usuari seria desitjable que pogues canviar informació del seu perfil
 
-## RF
+### Requisits Funcionals (RF)
+
+Enumerem tots els requisits funcionals RF
 
 |Codi | Història |Perfil |Prioritat|
 | -------- | ------- | -------- | ------- | 
