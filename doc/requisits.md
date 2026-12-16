@@ -65,6 +65,25 @@ Per a cada història escriu un criteri del camí correcte i un d'error (què pas
 
 ## 4. Requisits Funcionals ( Numera i prioritza )
 
+### Prioritat
+
+**Obligatori**: Sense això l'aplicació no té sentit\
+Registre, iniciar sessió, crear i llegir articles
+
+**Desitjable**:  Millora molt l'experiència\
+Comentaris, favorits, etiquetes
+
+**Opcional**: Es pot deixar per al final\
+Seguir autors i feed personal, paginació
+
+Modificar articles o perfil d'usuari podria estar entre Obligatori i desitjable, pot ser una mica subjectiu on les posem.\
+- Obligatori: Els autors han de poder modificar articles per solucionar possibles errades.
+- Desitjable: L'usuari 
+
+
+
+
+
 
 ## 5. Contrast amb l'especificació oficial
 
