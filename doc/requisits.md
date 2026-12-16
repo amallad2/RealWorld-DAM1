@@ -39,7 +39,28 @@ Com entro: Faig el registre i inicio sessió
 **Acció**: No puc posar Like a articles, hem redirigeix a la pàgina de Login\
 **Història d'Usuari**: Com a usuari visitant vull que és puguin veure el nº de likes d'un article però que no pugui posar like i m'envïi a la pàgina d'iniciar sessió.
 
+### Rol Registrat
+
+**Acció**: Puc crear articles\
+**Història d'Usuari**: Com a usuari registrat vull crear articles per a que tots tots els rols d'usuari puguin llegir-los\
+**Història d'Usuari**: Com a usuari registrat vull crear articles per a que els usuaris registrats puguin comentar-los
+
+
 ## 3. Criteris d'acceptació
+
+Per a cada història escriu un criteri del camí correcte i un d'error (què passa si alguna cosa falla):
+
+**Història d'Usuari**: Com a usuari visitant vull llegir articles que hagin escrit altres usuaris registrats
+- Camí correcte: puc llegir qualsevol article clicant a sobre de la pantalla principal https://realworld.app.is/article/why-python-is-overrated
+- Camí error: si modifico la URL https://realworld.app.is/article/why-python-is-overratedAAAAAAAAA dona un error Page Not Foung i puc clicar a la capçalera per tornar a l'inici o Home.
+
+**Història d'Usuari**: Com a usuari visitant vull que és puguin veure el nº de likes d'un article però que no pugui posar like i m'envïi a la pàgina d'iniciar sessió.
+- Cami correcte: puc veure el nº de likes d'un article només des de la plana principal
+- Camí error: si clico al like em redirigeix a la plana d'iniciar sessió
+
+**Història d'Usuari**: Com a usuari registrat vull crear articles per a que tots tots els rols d'usuari puguin llegir-los\
+- Cami correcte: puc crear articles des del formulari escrivint: Title, About i Content
+- Camí error: Si no omplo un d'aquests camps (Title, About o Content) em dona un alert indicant que falta un camp concret
 
 
 ## 4. Prioritats
