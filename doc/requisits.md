@@ -76,10 +76,14 @@ Comentaris, favorits, etiquetes
 **Opcional**: Es pot deixar per al final\
 Seguir autors i feed personal, paginació
 
-Modificar articles o perfil d'usuari podria estar entre Obligatori i desitjable, pot ser una mica subjectiu on les posem.\
+Modificar articles o perfil d'usuari podria estar entre Obligatori i desitjable, pot ser una mica subjectiu on les posem, decidiu entre vosaltres.\
 - Obligatori: Els autors han de poder modificar articles per solucionar possibles errades.
-- Desitjable: L'usuari 
+- Desitjable: L'usuari seria desitjable que pogues canviar informació del seu perfil
 
+## RF
+
+Codi | Història |Perfil |Prioritat|
+RF1.1 | Registrar-se a l'aplicació | Visitant |Obligatori |
 
 
 
