@@ -82,8 +82,9 @@ Modificar articles o perfil d'usuari podria estar entre Obligatori i desitjable,
 
 ## RF
 
-Codi | Història |Perfil |Prioritat|
-RF1.1 | Registrar-se a l'aplicació | Visitant |Obligatori |
+|Codi | Història |Perfil |Prioritat|
+| -------- | ------- | -------- | ------- | 
+|RF1.1 | Registrar-se a l'aplicació | Visitant |Obligatori |
 
 
 
