@@ -18,11 +18,11 @@ Data: 16/12/2026
 
 ### Rol Visitant
 
-Acció: Puc llegir articles
-\n Història d'Usuari: Com a usuari visitant vull llegir articles que hagin escrit altres usuaris registrats
+**Acció**: Puc llegir articles\
+**Història d'Usuari**: Com a usuari visitant vull llegir articles que hagin escrit altres usuaris registrats
 
-Acció: No puc posar Like a articles, hem redirigeix a la pàgina de Login
-\n Història d'Usuari: Com a usuari visitant vull que és puguin veure el nº de likes d'un article però que no pugui posar like i m'envïi a la pàgina d'iniciar sessió.
+**Acció**: No puc posar Like a articles, hem redirigeix a la pàgina de Login\
+**Història d'Usuari**: Com a usuari visitant vull que és puguin veure el nº de likes d'un article però que no pugui posar like i m'envïi a la pàgina d'iniciar sessió.
 
 ## 3. Criteris d'acceptació
 
