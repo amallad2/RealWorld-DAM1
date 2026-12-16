@@ -1,9 +1,9 @@
 # Requisits funcionals de Conduit 
 https://realworld.app.is/
 
-Autor/a: Albert Mallada
-Parella: X,Y 
-Data: 16/12/2026
+Autor/a: Albert Mallada\
+Parella: X, Y \
+Data: 16/12/2026 \
 
 ## 1. Perfils d'usuari
 
