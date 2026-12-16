@@ -85,6 +85,17 @@ Modificar articles o perfil d'usuari podria estar entre Obligatori i desitjable,
 |Codi | Història |Perfil |Prioritat|
 | -------- | ------- | -------- | ------- | 
 |RF1.1 | Registrar-se a l'aplicació | Visitant |Obligatori |
+|RF1.1 | Iniciar sessió | Visitant |Obligatori |
+|RF1.2 | Iniciar sessió | Visitant |Obligatori |
+|RF1.3 | Llegir articles | Visitant |Obligatori |
+|RF1.4 | Llegir comentaris | Visitant |Obligatori |
+|RF1.5 | Cercar articles per tags | Visitant |Desitjable |
+|RF1.6 | Crear articles | Registrat |Obligatori |
+|RF1.7 | Modificar articles | Registrat |Obligatori |
+|RF1.8 | Modificar perfil d'usuari | Registrat |Desitjable |
+
+
+
 
 
 
